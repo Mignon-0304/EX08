@@ -148,6 +148,7 @@ void burger::customize(){
     if(name=="素堡" && MCE[1]) appearance.push_back("[___(__)___]");
     if(MCE[2]) appearance.push_back("w~wWw~wW~w~W");
     appearance.push_back("(__________)");
+    //素堡不管怎樣會有一顆蛋！
 }
 
 void burger::output(){
